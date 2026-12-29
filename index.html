@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS GEAR — Games, Consoles &amp; Pro Gaming Store</title>
+  <meta name="description" content="Shop the latest PC, PS5 & Xbox games, consoles, pro controllers, headsets, mechanical keyboards, and gaming setups at NEXUS GEAR." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Promo Strip -->
+  <div class="promo-strip">
+    <span>Free express shipping across India on orders over <strong>₹2,999</strong></span>
+    <span class="promo-sep">•</span>
+    <span>Use code <strong>NEXUS10</strong> for 10% off or <strong>GAMER500</strong> for ₹500 off ₹3,000+</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="NEXUS GEAR Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="9" fill="url(#ngGrad)" />
+            <path d="M12 24V12l12 12V12" stroke="#0b0e14" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <defs>
+              <linearGradient id="ngGrad" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00e5ff" />
+                <stop offset="1" stop-color="#8b5cf6" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">NEXUS<span>GEAR</span></span>
+      </a>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          data-testid="search-input"
+          placeholder="Search games, PS5, headsets, keyboards..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="wishlistToggleBtn" data-testid="wishlist-filter-btn" title="Saved items" aria-label="Toggle wishlist view">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 21s-7-4.5-9.5-8.5C.5 9 2.5 5 6.5 5c2.2 0 4 1.2 5.5 3 1.5-1.8 3.3-3 5.5-3 4 0 6 4 4 7.5C19 16.5 12 21 12 21z" stroke-linejoin="round" />
+          </svg>
+          <span class="badge" id="wishlistCount" data-testid="wishlist-count">0</span>
+        </button>
+
+        <button class="cart-btn" id="cartOpenBtn" data-testid="cart-open-btn" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 4h2l2.4 10.5a2 2 0 0 0 2 1.5h7.6a2 2 0 0 0 2-1.5L21 7H6" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="10" cy="20" r="1.4" />
+            <circle cx="17.5" cy="20" r="1.4" />
+          </svg>
+          <span class="cart-btn-label">Cart</span>
+          <span class="badge badge-accent" id="cartCount" data-testid="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-pill">SEASON DROP • 2026 COLLECTION</span>
+          <h1>Level Up Your <span class="gradient-text">Setup &amp; Library.</span></h1>
+          <p class="hero-sub">
+            Discover blockbuster PC, PS5 &amp; Xbox games, pro-grade controllers, spatial audio headsets,
+            mechanical keyboards, and tournament monitors — all in one place.
+          </p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary" data-testid="hero-shop-btn">Shop Catalog</a>
+            <button class="btn btn-ghost" id="dealsJumpBtn" data-testid="hero-deals-btn">Browse Hot Deals</button>
+          </div>
+          <div class="hero-stats">
+            <div><strong>16+</strong><span>Curated Items</span></div>
+            <div><strong>100%</strong><span>Authentic Gear</span></div>
+            <div><strong>4.8★</strong><span>Gamer Rating</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-glow"></div>
+            <svg viewBox="0 0 360 250" fill="none" class="hero-svg">
+              <defs>
+                <linearGradient id="ctrlBody" x1="60" y1="60" x2="300" y2="210" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#1e293b" />
+                  <stop offset="1" stop-color="#0f172a" />
+                </linearGradient>
+                <linearGradient id="neonLine" x1="0" y1="0" x2="360" y2="250" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#00e5ff" />
+                  <stop offset="1" stop-color="#8b5cf6" />
+                </linearGradient>
+              </defs>
+              <!-- Decorative rings -->
+              <circle cx="180" cy="126" r="106" stroke="url(#neonLine)" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6" />
+              <circle cx="180" cy="126" r="82" stroke="#00e5ff" stroke-opacity="0.12" stroke-width="1" />
+              <!-- Game Controller -->
+              <path d="M98 100 C98 78 122 68 180 68 C238 68 262 78 262 100 L282 162 C288 182 276 202 256 200 C240 198 228 184 218 168 L142 168 C132 184 120 198 104 200 C84 202 72 182 78 162 Z" fill="url(#ctrlBody)" stroke="url(#neonLine)" stroke-width="2.5" />
+              <!-- Touchpad -->
+              <rect x="148" y="80" width="64" height="32" rx="7" fill="#0b0e14" stroke="#00e5ff" stroke-opacity="0.55" stroke-width="1.5" />
+              <!-- D-Pad -->
+              <rect x="114" y="106" width="12" height="36" rx="3" fill="#00e5ff" fill-opacity="0.85" />
+              <rect x="102" y="118" width="36" height="12" rx="3" fill="#00e5ff" fill-opacity="0.85" />
+              <!-- Action Buttons -->
+              <circle cx="240" cy="108" r="7" fill="#8b5cf6" />
+              <circle cx="256" cy="124" r="7" fill="#00e5ff" />
+              <circle cx="224" cy="124" r="7" fill="#f43f5e" />
+              <circle cx="240" cy="140" r="7" fill="#10b981" />
+              <!-- Analog Sticks -->
+              <circle cx="152" cy="146" r="14" fill="#0b0e14" stroke="#64748b" stroke-width="2" />
+              <circle cx="152" cy="146" r="7" fill="#1e293b" />
+              <circle cx="208" cy="146" r="14" fill="#0b0e14" stroke="#64748b" stroke-width="2" />
+              <circle cx="208" cy="146" r="7" fill="#1e293b" />
+              <!-- Floating Badge -->
+              <g transform="translate(216 26)">
+                <rect width="120" height="32" rx="16" fill="#0b0e14" fill-opacity="0.9" stroke="#00e5ff" stroke-opacity="0.5" />
+                <text x="60" y="20" text-anchor="middle" fill="#00e5ff" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">PRO GEAR READY</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">⚡</span>
+          <div><strong>Instant Digital Keys</strong><span>Games delivered immediately</span></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🚚</span>
+          <div><strong>Fast India Delivery</strong><span>Free shipping over ₹2,999</span></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🛡️</span>
+          <div><strong>Official Warranty</strong><span>Brand-sealed gaming hardware</span></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">↩️</span>
+          <div><strong>Easy 7-Day Returns</strong><span>Hassle-free hardware swaps</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <h2>Explore <span id="catalogHeading">All Products</span></h2>
+            <p class="result-count" id="resultCount" data-testid="result-count">Showing 16 items</p>
+          </div>
+
+          <div class="controls-right">
+            <select id="platformSelect" data-testid="platform-filter" aria-label="Filter by platform">
+              <option value="All">All Platforms</option>
+              <option value="PC">PC</option>
+              <option value="PS5">PS5</option>
+              <option value="Xbox">Xbox</option>
+              <option value="Multi">Multi-Platform</option>
+            </select>
+
+            <select id="sortSelect" data-testid="sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+              <option value="discount">Biggest Discount</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="category-pills" id="categoryPills" role="tablist" aria-label="Product categories"></div>
+
+        <div class="product-grid" id="productGrid" data-testid="product-grid"></div>
+
+        <div class="empty-state hidden" id="emptyState" data-testid="empty-state">
+          <h3>No gear matched your filters.</h3>
+          <p>Try clearing your search or switching back to all categories.</p>
+          <button class="btn btn-primary" id="resetFiltersBtn" data-testid="reset-filters-btn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-text">NEXUS<span>GEAR</span></span>
+        </div>
+        <p class="footer-note">
+          Curated demo storefront for PC, PS5 &amp; Xbox games, consoles, controllers, and pro gaming gear.
+          Built with semantic HTML, CSS, vanilla JS &amp; QA-ready <code>data-testid</code> selectors.
+        </p>
+        <p class="demo-disclaimer">Demo Store: Checkout is simulated locally — no real orders or payments are processed.</p>
+      </div>
+      <div>
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#catalog" data-footer-cat="Games">Games</a></li>
+          <li><a href="#catalog" data-footer-cat="Consoles">Consoles</a></li>
+          <li><a href="#catalog" data-footer-cat="Controllers & Peripherals">Controllers &amp; Peripherals</a></li>
+          <li><a href="#catalog" data-footer-cat="Audio & Displays">Audio &amp; Displays</a></li>
+          <li><a href="#catalog" data-footer-cat="Chairs & Bundles">Chairs &amp; Bundles</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Promo Codes</h4>
+        <ul>
+          <li><code>NEXUS10</code> — 10% off any order</li>
+          <li><code>GAMER500</code> — ₹500 off ₹3,000+</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 NEXUS GEAR • Demo project by Prajwal Gunjal</span>
+      <span>Built for speed, design &amp; automated QA testing</span>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="overlay hidden" id="cartOverlay" data-testid="cart-overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" data-testid="cart-drawer" aria-label="Shopping Cart">
+    <div class="drawer-head">
+      <h3>Your Cart (<span id="drawerItemCount">0</span>)</h3>
+      <button class="close-btn" id="cartCloseBtn" data-testid="cart-close-btn" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="cartItems" data-testid="cart-items"></div>
+
+    <div class="drawer-foot" id="cartFooter">
+      <div class="promo-row">
+        <input type="text" id="promoInput" data-testid="promo-input" placeholder="Promo code (NEXUS10 / GAMER500)" />
+        <button class="btn btn-secondary" id="applyPromoBtn" data-testid="apply-promo-btn">Apply</button>
+      </div>
+      <div class="promo-msg" id="promoMsg" data-testid="promo-msg"></div>
+
+      <div class="summary-rows">
+        <div><span>Subtotal</span><strong id="cartSubtotal" data-testid="cart-subtotal">₹0</strong></div>
+        <div class="discount-row hidden" id="discountRow"><span>Discount</span><strong id="cartDiscount" data-testid="cart-discount">-₹0</strong></div>
+        <div><span>Shipping</span><strong id="cartShipping" data-testid="cart-shipping">Free</strong></div>
+        <div class="summary-total"><span>Total</span><strong id="cartTotal" data-testid="cart-total">₹0</strong></div>
+      </div>
+
+      <button class="btn btn-primary btn-block" id="checkoutBtn" data-testid="checkout-btn">Proceed to Demo Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-wrap hidden" id="productModal" data-testid="product-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="close-btn modal-close" id="productModalClose" aria-label="Close details">&times;</button>
+      <div class="modal-body" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Demo Checkout Modal -->
+  <div class="modal-wrap hidden" id="checkoutModal" data-testid="checkout-modal" role="dialog" aria-modal="true">
+    <div class="modal-card checkout-card">
+      <button class="close-btn modal-close" id="checkoutModalClose" aria-label="Close checkout">&times;</button>
+      <div id="checkoutFormWrap">
+        <span class="hero-pill">DEMO CHECKOUT • NO REAL CHARGE</span>
+        <h3>Complete Your Order</h3>
+        <form id="checkoutForm" data-testid="checkout-form" novalidate>
+          <div class="form-grid">
+            <label>
+              Full Name
+              <input type="text" id="custName" data-testid="checkout-name" required placeholder="e.g. Rohan Patil" />
+            </label>
+            <label>
+              Email Address
+              <input type="email" id="custEmail" data-testid="checkout-email" required placeholder="rohan@example.com" />
+            </label>
+          </div>
+          <label>
+            Shipping Address (physical items)
+            <input type="text" id="custAddress" data-testid="checkout-address" required placeholder="House / Street, City, PIN Code" />
+          </label>
+          <label>
+            Payment Method (Simulated)
+            <select id="custPayment" data-testid="checkout-payment">
+              <option value="UPI">UPI (Demo)</option>
+              <option value="Card">Credit / Debit Card (Demo)</option>
+              <option value="COD">Cash on Delivery (Demo)</option>
+            </select>
+          </label>
+          <div class="checkout-error hidden" id="checkoutError" data-testid="checkout-error"></div>
+          <button type="submit" class="btn btn-primary btn-block" id="placeOrderBtn" data-testid="place-order-btn">
+            Place Demo Order (<span id="checkoutTotalLabel">₹0</span>)
+          </button>
+        </form>
+      </div>
+      <div class="order-success hidden" id="orderSuccess" data-testid="order-success">
+        <div class="success-icon">✓</div>
+        <h3>Order Confirmed!</h3>
+        <p>Order ID: <strong id="orderIdLabel" data-testid="order-id"></strong></p>
+        <p class="muted">This is a simulated demo order — no payment was charged and no physical item will ship.</p>
+        <button class="btn btn-primary" id="continueShoppingBtn" data-testid="continue-shopping-btn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast" data-testid="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
